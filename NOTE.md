@@ -1,8 +1,8 @@
 # The Tutte–Coxeter substitution minimum is exactly 345
 
 Status: published 2026-12-27, not peer reviewed. Certificate coverage
-is partial; see §6 for exactly what is DRUP-certified and what is
-MILP-exact only. Prior work: Kawane 345 graph (Erdos Problem a Day
+is partial; see §6 for exactly what is DRUP-certified and what rests on
+uncertified HiGHS verdicts. Prior work: Kawane 345 graph (Erdos Problem a Day
 esrtte, 2026-12-05); Martinez exact minima 345/370 for the
 {H7,H8*,H15} family over any cubic base (yzgsqk, 2026-12-21). This
 note widens the catalogue with K1/K3 on TC30, full window regime.
@@ -59,8 +59,10 @@ assembled n=345, m=525, degrees {3:330, 4:15}, C4=C8=C16=0 by direct
 count, full 41,400-cycle oracle 0 violations hence C32=0.
 
 ## 5. Results
-All Case B mixes (98) and Case C split cases (27) are UNSAT exact by
-MILP (HiGHS, cycle subset L≤12, hence exact for the full regime);
+All Case B mixes (98) and Case C split cases (27) are UNSAT by HiGHS
+(floating-point MILP, cycle subset L≤12; a subset UNSAT verdict
+implies the full-regime statement only as far as the solver
+verdict is trusted — no certificate);
 see sonnet_attack_20261227 REPORT/REPORT2 for walls and artefacts.
 Case A mixes are UNSAT by SAT (CaDiCaL 3.0.0 via PySAT).
 
@@ -68,7 +70,7 @@ Case A mixes are UNSAT by SAT (CaDiCaL 3.0.0 via PySAT).
 DRUP proofs + CNF + SHA-256 manifest are included for the instances
 listed in manifest.json, verifiable with verify_case.py using the
 bundled drup_check.c (own checker: RUP+RAT+deletions; not drat-trim).
-Instances not listed there are MILP-exact only, without proof
+Instances not listed there are HiGHS floating-point MILP verdicts only, without proof
 certificates. The encoding itself (gadget catalogue, interval
 contiguity, domination of N7/W8, symmetry fixes) is argued in §1–3
 and not machine-certified. No claim of novelty over Kawane's graph;

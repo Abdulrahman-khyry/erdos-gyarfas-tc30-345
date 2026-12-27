@@ -1,6 +1,5 @@
 import sys, os, json, time, itertools, threading, random
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'gadget_hunt_20261226'))
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'open_points_20261226'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 from options import gadget_options
 from cp_assign import cycle_slots
@@ -12,7 +11,7 @@ except ImportError:
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GADGETS = json.load(open(os.path.join(HERE, '..', 'gadget_hunt_20261226', 'devine_library.json')))
+GADGETS = json.load(open(os.path.join(HERE, 'devine_library.json')))
 for g in GADGETS:
     g['edges'] = [tuple(e) for e in g['edges']]
 KEEP = ['K1-singleton', 'K3', 'M7', 'B8', 'Q15']

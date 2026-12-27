@@ -14,6 +14,12 @@ assembled graph of minimum degree ≥ 3 avoiding cycles of lengths
 15×B8 + 15×Q15). No substitution of size ≤ 344 works — in the full
 window regime, not only the all-long regime.
 
+**Certificate caveat, next to the claim:** 125 window cases
+(98 mixes + 27 split cases) have **no proof certificate** — they
+rest on HiGHS floating-point MILP verdicts. See ERRATUM.md
+(2026-12-27) for a symmetry-breaking bug in the originally
+published 338 proof and its correction.
+
 This is optimality **on this base with this catalogue only**. It is
 not a general lower bound of 345 for unrestricted graphs, and it does
 not resolve Erdős #64.
@@ -35,7 +41,7 @@ not resolve Erdős #64.
 
 - DRUP-certified, independently checkable here: all-long mixes of
   size 338 and 342 (CNF + proof + SHA-256 in `manifest.json`).
-- MILP-exact only (HiGHS), **no proof certificate**: all-long mixes
+- Decided by HiGHS (floating-point MILP), **no proof certificate** — solver verdicts, not exact-arithmetic proofs: all-long mixes
   343/344, the 98 window mixes with mins ≥ 260, and the 27 split
   cases with mins ≤ 259. Results and walls in `results/`.
 - The checker `drup_check.c` is our own (RUP+RAT+deletions), not
@@ -61,7 +67,7 @@ proof. No solver is run.
 - `verify_case.py`, `drup_check.c` — independent verification
 - `code/` — encoding and search code (attack, MILP mixes, window,
   certification)
-- `results/` — run reports and raw result JSON for the MILP-exact part
+- `results/` — run reports and raw result JSON for the uncertified HiGHS part
 - `SHA256SUMS` — hashes of every file in this package
 
 ## AI assistance disclosure

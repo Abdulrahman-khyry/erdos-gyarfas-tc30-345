@@ -14,15 +14,15 @@
     "mins": 282
    },
    "status": "UNSAT",
-   "cnf_sha256": "9471ee25bf4c20ac804e9ce4c8d51d6d6abc7b2f45ab2fcfaab3b23af1863504",
-   "proof_sha256": "adf617bd0dcd7614449bbabab6bffa890fbd010d59006271dce15ecea1671cd4",
-   "clauses": 128137,
-   "vars": 21500,
-   "proof_lines": 654141,
-   "cnf_gz_bytes": 457495,
-   "drup_gz_bytes": 5475227,
+   "cnf_sha256": "b307e593eb4decada0b75f9965b2c01b4f42812e1e64cd7e1915bfbd68d7384a",
+   "proof_sha256": "d37f856eec77d2953411f9feb476b13eeb6dbd4250141150bb04a288bc5c357f",
+   "clauses": 124139,
+   "vars": 21440,
+   "proof_lines": 806748,
+   "cnf_gz_bytes": 445323,
+   "drup_gz_bytes": 7647430,
    "solver": "Cadical300 (PySAT) with_proof",
-   "encoding": "alllong build + slot0 fix + lex-leader S6 generators"
+   "encoding": "alllong build + slot0 fix ONLY (lex-leader removed, see ERRATUM.md); regenerated 2026-12-27"
   },
   {
    "label": "alllong_mix1_size342",
@@ -46,7 +46,7 @@
    "cnf_gz_bytes": 456802,
    "drup_gz_bytes": 7160203,
    "solver": "Cadical300 (PySAT) with_proof",
-   "encoding": "alllong build + slot0 fix + lex-leader S6 generators"
+   "encoding": "alllong build + slot0 fix + lex-leader S6 generators (slot0=M7, lex-compatible; see ERRATUM.md)"
   }
  ],
  "uncertified": {
@@ -56,6 +56,7 @@
   ],
   "window_mixes_mins_ge_260": 98,
   "split_cases": 27,
-  "status": "MILP-exact only (HiGHS), no DRUP certificate within cap; SAT encoding measured >>300s/mix window, >300s alllong 343/344"
- }
+  "status": "HiGHS floating-point MILP verdicts only, no DRUP certificate; corrected-encoding SAT for 342/343/344 exceeded 300-600s caps in repair attempt"
+ },
+ "erratum": "ERRATUM.md (2026-12-27): original 338 proof over-constrained, replaced"
 }

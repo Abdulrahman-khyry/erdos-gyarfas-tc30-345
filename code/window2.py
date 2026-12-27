@@ -1,5 +1,5 @@
-import sys, time, json, itertools
-sys.path.insert(0,'../gadget_hunt_20261226'); sys.path.insert(0,'../open_points_20261226')
+import sys, os, time, json, itertools
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from attack import *
 import numpy as np
 from scipy.optimize import milp, LinearConstraint, Bounds
