@@ -80,3 +80,12 @@ This work was produced with substantial AI assistance: Muse
 Gemini Neon were consulted on strategy and encoding. The human author
 directed the project and authorized publication. No independent human
 mathematical verification is claimed.
+
+## Addition 2026-12-28: sum-32 4-port piece
+
+`fourport/` exhibits a clean 4-port piece with port-pair minima
+[2,7,7,7,7,2] summing to 32, with an independent distance checker,
+and a counting proof that this piece alone (any orientation per slot)
+creates a 32-cycle on each of six explicit 4-regular girth-5 bases on
+19/20/21 vertices. No structural barrier claim; mixed libraries are
+not excluded. See `fourport/NOTE.md`.
