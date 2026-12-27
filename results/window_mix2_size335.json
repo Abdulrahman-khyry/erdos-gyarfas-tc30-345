@@ -1,0 +1,26 @@
+{
+ "label": "window_mix2_size335",
+ "counts": {
+  "K1": 3,
+  "K3": 2,
+  "M7": 0,
+  "B8": 7,
+  "Q15": 18
+ },
+ "size": 335,
+ "slot0": "K3",
+ "lmax": 8,
+ "info": {
+  "cycle_cons": 270,
+  "cycles": 90
+ },
+ "cnf_sha256": "ff5a67598fac683831b6e439028d2aa04d0025587e54f61422bbd8bc234c3eec",
+ "status": "UNSAT",
+ "wall": 268.28,
+ "vars": 163838,
+ "clauses": 807317,
+ "proof_lines": 3518376,
+ "proof_sha256": "957a49c52f80e73ad4ce4b0c8aaf3789fb1b5198d39d32078b19434c246a3832",
+ "window_mix2_size335.cnf.gz_bytes": 2966088,
+ "window_mix2_size335.drup.gz_bytes": 17710629
+}

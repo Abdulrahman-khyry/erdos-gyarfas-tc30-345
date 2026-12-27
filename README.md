@@ -14,8 +14,11 @@ assembled graph of minimum degree ≥ 3 avoiding cycles of lengths
 15×B8 + 15×Q15). No substitution of size ≤ 344 works — in the full
 window regime, not only the all-long regime.
 
-**Certificate caveat, next to the claim:** 125 window cases
-(98 mixes + 27 split cases) have **no proof certificate** — they
+**Certificate caveat, next to the claim:** 121 of 125 window cases
+(94 mixes + 27 split cases) have **no proof certificate**; 4 of the
+5 slowest mixes now have DRUP proofs (`window_mix{1,2,3,4}_*.drup.gz`,
+slot0-only symmetry, quotient cycles L<=8; the slowest mix remains
+uncertified, SAT UNKNOWN at 450-1200s) — they
 rest on HiGHS floating-point MILP verdicts. See ERRATUM.md
 (2026-12-27) for a symmetry-breaking bug in the originally
 published 338 proof and its correction.
