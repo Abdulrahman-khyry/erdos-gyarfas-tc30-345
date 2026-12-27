@@ -1,0 +1,61 @@
+{
+ "certificates": [
+  {
+   "label": "alllong_mix0_size338",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 0,
+     "M7": 0,
+     "B8": 16,
+     "Q15": 14
+    },
+    "size": 338,
+    "mins": 282
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "9471ee25bf4c20ac804e9ce4c8d51d6d6abc7b2f45ab2fcfaab3b23af1863504",
+   "proof_sha256": "adf617bd0dcd7614449bbabab6bffa890fbd010d59006271dce15ecea1671cd4",
+   "clauses": 128137,
+   "vars": 21500,
+   "proof_lines": 654141,
+   "cnf_gz_bytes": 457495,
+   "drup_gz_bytes": 5475227,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "alllong build + slot0 fix + lex-leader S6 generators"
+  },
+  {
+   "label": "alllong_mix1_size342",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 0,
+     "M7": 3,
+     "B8": 12,
+     "Q15": 15
+    },
+    "size": 342,
+    "mins": 282
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "32bb2dd70c01efd01360ff9b21ff84ea2e5d3950edd5ebdb25e699d3c0d46cec",
+   "proof_sha256": "5b5fbf4efcf0b8e50735f2e0bf5f252676cae335dc467656ee4084c90791188b",
+   "clauses": 128343,
+   "vars": 21648,
+   "proof_lines": 745430,
+   "cnf_gz_bytes": 456802,
+   "drup_gz_bytes": 7160203,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "alllong build + slot0 fix + lex-leader S6 generators"
+  }
+ ],
+ "uncertified": {
+  "alllong_mixes": [
+   "size343 (0,0,2,13,15)",
+   "size344 (0,0,1,14,15)"
+  ],
+  "window_mixes_mins_ge_260": 98,
+  "split_cases": 27,
+  "status": "MILP-exact only (HiGHS), no DRUP certificate within cap; SAT encoding measured >>300s/mix window, >300s alllong 343/344"
+ }
+}

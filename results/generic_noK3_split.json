@@ -1,0 +1,132 @@
+[
+ {
+  "label": "tc30_noK3_K1eq5",
+  "status": "UNSAT",
+  "wall": 53.6
+ },
+ {
+  "label": "tc30_noK3_K1eq6",
+  "status": "UNSAT",
+  "wall": 40.3
+ },
+ {
+  "label": "tc30_noK3_K1eq7",
+  "status": "UNSAT",
+  "wall": 40.3
+ },
+ {
+  "label": "tc30_noK3_K1eq8",
+  "status": "UNSAT",
+  "wall": 50.6
+ },
+ {
+  "label": "tc30_noK3_K1eq9",
+  "status": "UNSAT",
+  "wall": 36.8
+ },
+ {
+  "label": "tc30_noK3_K1eq10",
+  "status": "UNSAT",
+  "wall": 54.9
+ },
+ {
+  "label": "tc30_noK3_K1eq11",
+  "status": "UNSAT",
+  "wall": 68.0
+ },
+ {
+  "label": "tc30_noK3_K1eq12",
+  "status": "UNSAT",
+  "wall": 79.8
+ },
+ {
+  "label": "tc30_noK3_K1eq13",
+  "status": "UNSAT",
+  "wall": 129.9
+ },
+ {
+  "label": "tc30_noK3_K1eq14",
+  "status": "UNSAT",
+  "wall": 118.9
+ },
+ {
+  "label": "tc30_noK3_K1eq15",
+  "status": "UNSAT",
+  "wall": 184.1
+ },
+ {
+  "label": "tc30_noK3_K1eq16",
+  "status": "UNSAT",
+  "wall": 135.5
+ },
+ {
+  "label": "tc30_noK3_K1eq17",
+  "status": "UNSAT",
+  "wall": 163.3
+ },
+ {
+  "label": "tc30_noK3_K1eq18",
+  "status": "UNSAT",
+  "wall": 180.6
+ },
+ {
+  "label": "tc30_noK3_K1eq19",
+  "status": "UNSAT",
+  "wall": 157.5
+ },
+ {
+  "label": "tc30_noK3_K1eq20",
+  "status": "UNSAT",
+  "wall": 156.8
+ },
+ {
+  "label": "tc30_noK3_K1eq21",
+  "status": "UNSAT",
+  "wall": 164.9
+ },
+ {
+  "label": "tc30_noK3_K1eq22",
+  "status": "UNSAT",
+  "wall": 84.5
+ },
+ {
+  "label": "tc30_noK3_K1eq23",
+  "status": "UNSAT",
+  "wall": 53.5
+ },
+ {
+  "label": "tc30_noK3_K1eq24",
+  "status": "UNSAT",
+  "wall": 52.1
+ },
+ {
+  "label": "tc30_noK3_K1eq25",
+  "status": "UNSAT",
+  "wall": 68.3
+ },
+ {
+  "label": "tc30_noK3_K1eq26",
+  "status": "UNSAT",
+  "wall": 24.3
+ },
+ {
+  "label": "tc30_noK3_K1eq27",
+  "status": "UNSAT",
+  "wall": 5.5
+ },
+ {
+  "label": "tc30_noK3_K1eq28",
+  "status": "UNSAT",
+  "wall": 5.0
+ },
+ {
+  "label": "tc30_noK3_K1eq29",
+  "status": "UNSAT",
+  "wall": 4.3
+ },
+ {
+  "label": "tc30_noK3_K1eq30",
+  "status": "UNSAT",
+  "wall": 2.1
+ }
+]

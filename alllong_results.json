@@ -1,0 +1,64 @@
+[
+ {
+  "label": "alllong_mix0_size338",
+  "mix": {
+   "counts": {
+    "K1": 0,
+    "K3": 0,
+    "M7": 0,
+    "B8": 16,
+    "Q15": 14
+   },
+   "size": 338,
+   "mins": 282
+  },
+  "slot0": "Q15",
+  "info": {
+   "cycles": 41400,
+   "cycle_cons": 162,
+   "cyc8": 90,
+   "surplus": 6,
+   "lex_leader": "S6 generators"
+  },
+  "vars": 21500,
+  "clauses": 128137,
+  "wall": 39.18,
+  "status": "UNSAT",
+  "cnf_sha256": "9471ee25bf4c20ac804e9ce4c8d51d6d6abc7b2f45ab2fcfaab3b23af1863504",
+  "proof_lines": 654141,
+  "proof_sha256": "adf617bd0dcd7614449bbabab6bffa890fbd010d59006271dce15ecea1671cd4",
+  "cnf_gz_bytes": 457495,
+  "drup_gz_bytes": 5475227
+ },
+ {
+  "label": "alllong_mix1_size342",
+  "mix": {
+   "counts": {
+    "K1": 0,
+    "K3": 0,
+    "M7": 3,
+    "B8": 12,
+    "Q15": 15
+   },
+   "size": 342,
+   "mins": 282
+  },
+  "slot0": "M7",
+  "info": {
+   "cycles": 41400,
+   "cycle_cons": 162,
+   "cyc8": 90,
+   "surplus": 6,
+   "lex_leader": "S6 generators"
+  },
+  "vars": 21648,
+  "clauses": 128343,
+  "wall": 60.96,
+  "status": "UNSAT",
+  "cnf_sha256": "32bb2dd70c01efd01360ff9b21ff84ea2e5d3950edd5ebdb25e699d3c0d46cec",
+  "proof_lines": 745430,
+  "proof_sha256": "5b5fbf4efcf0b8e50735f2e0bf5f252676cae335dc467656ee4084c90791188b",
+  "cnf_gz_bytes": 456802,
+  "drup_gz_bytes": 7160203
+ }
+]

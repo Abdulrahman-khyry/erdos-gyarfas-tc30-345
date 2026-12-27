@@ -1,0 +1,73 @@
+# The Tutte–Coxeter substitution minimum is exactly 345
+
+Computer-assisted partial result on the Erdős–Gyárfás conjecture
+(Erdős problem #64). Published 2026-12-27 with the limits below
+stated up front. Not peer reviewed.
+
+## Claim (exact scope)
+
+Substituting a 3-port gadget from the catalogue {K1, K3, M7, B8, Q15}
+(sizes 1, 3, 7, 8, 15; N7/W8 dominated by M7/B8) at every vertex of
+the Tutte–Coxeter graph TC30, in any orientation, the smallest
+assembled graph of minimum degree ≥ 3 avoiding cycles of lengths
+4, 8, 16 and 32 has exactly **345 vertices** (Kawane's graph,
+15×B8 + 15×Q15). No substitution of size ≤ 344 works — in the full
+window regime, not only the all-long regime.
+
+This is optimality **on this base with this catalogue only**. It is
+not a general lower bound of 345 for unrestricted graphs, and it does
+not resolve Erdős #64.
+
+## Prior work (priority)
+
+- Kawane's 345-vertex graph: Erdős Problem a Day submission `esrtte`,
+  2026-12-05 (verified there).
+- Álvaro Martínez, Erdős Problem a Day submission `yzgsqk`
+  (2026-12-21): exact minima 345/370 for the three-block family
+  {H7, H8*, H15} over **any** cubic base. That claim precedes this
+  package and is broader in base scope, narrower in catalogue.
+- What this package adds: the same optimum 345 on TC30 when the
+  catalogue is widened with K1/K3 (singletons and triangles) and
+  M7 orientations, covering the full window regime (short quotient
+  cycles allowed), with the case split and artefacts below.
+
+## Certificate status (honest limits)
+
+- DRUP-certified, independently checkable here: all-long mixes of
+  size 338 and 342 (CNF + proof + SHA-256 in `manifest.json`).
+- MILP-exact only (HiGHS), **no proof certificate**: all-long mixes
+  343/344, the 98 window mixes with mins ≥ 260, and the 27 split
+  cases with mins ≤ 259. Results and walls in `results/`.
+- The checker `drup_check.c` is our own (RUP+RAT+deletions), not
+  drat-trim. The encoding (catalogue, interval contiguity, domination,
+  symmetry fixes) is argued in `NOTE.md` §1–3, not machine-certified.
+
+## Verify
+
+```bash
+python3 verify_case.py alllong_mix0_size338
+python3 verify_case.py alllong_mix1_size342
+```
+
+Each checks SHA-256 against `manifest.json`, compiles the checker,
+requires a truncated fake proof to be rejected, then checks the real
+proof. No solver is run.
+
+## Contents
+
+- `NOTE.md` — the argument, case split, encodings, certificate status
+- `manifest.json`, `alllong_results.json` — hashes and solver records
+- `*.cnf.gz`, `*.drup.gz` — certified instances (338, 342)
+- `verify_case.py`, `drup_check.c` — independent verification
+- `code/` — encoding and search code (attack, MILP mixes, window,
+  certification)
+- `results/` — run reports and raw result JSON for the MILP-exact part
+- `SHA256SUMS` — hashes of every file in this package
+
+## AI assistance disclosure
+
+This work was produced with substantial AI assistance: Muse
+(Meta) directed and executed the computation; Claude Sonnet 5.6 and
+Gemini Neon were consulted on strategy and encoding. The human author
+directed the project and authorized publication. No independent human
+mathematical verification is claimed.
