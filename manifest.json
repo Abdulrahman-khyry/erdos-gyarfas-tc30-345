@@ -1300,6 +1300,118 @@
    "drup_gz_bytes": 19751361,
    "solver": "Cadical300 (PySAT) with_proof",
    "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r13_0_size343_0-6-0-5-19",
+   "counts": {
+    "K1": 0,
+    "K3": 6,
+    "M7": 0,
+    "B8": 5,
+    "Q15": 19
+   },
+   "size": 343,
+   "cnf_sha256": "eaa4ee90652975896bc8e24315d3f351c5a90e7a8c517ec5166b400bf0133ff4",
+   "proof_sha256": "c03fd2956e2aaa68e1d2939c9269bb72ab73d073d9d1519b3af1cc1a51447871",
+   "proof_lines": 4020871
+  },
+  {
+   "label": "window_r13_1_size340_0-8-0-2-20",
+   "counts": {
+    "K1": 0,
+    "K3": 8,
+    "M7": 0,
+    "B8": 2,
+    "Q15": 20
+   },
+   "size": 340,
+   "cnf_sha256": "9f590b85a6d8391fc78440160a5ec5301b3d2cf930d5d66f1e3429f1aca46a88",
+   "proof_sha256": "1309e71bbbf702a09d029bb85b2f7a1467ccf2bc217a7c3c43687bbbb37f3448",
+   "proof_lines": 3428225
+  },
+  {
+   "label": "window_r13_2_size327_0-5-0-9-16",
+   "counts": {
+    "K1": 0,
+    "K3": 5,
+    "M7": 0,
+    "B8": 9,
+    "Q15": 16
+   },
+   "size": 327,
+   "cnf_sha256": "acadc08cb92ff4322695fd19e180bc51e5f0c7a2625080a5433f53c1b0a1c97f",
+   "proof_sha256": "b694af516ab6a68581f311ab989ce08a6ee2a2890732bc6f2cc8a0ee46a21bde",
+   "proof_lines": 2926259
+  },
+  {
+   "label": "window_r13_3_size334_1-5-0-6-18",
+   "counts": {
+    "K1": 1,
+    "K3": 5,
+    "M7": 0,
+    "B8": 6,
+    "Q15": 18
+   },
+   "size": 334,
+   "cnf_sha256": "76bf9972a58e6f5698523c288ffa1f5d5cec93c203bc3fac241d8ab1b9d8a9a0",
+   "proof_sha256": "10d369b5d120f8fc47a1f8b329bd6dd3b58e977138e7be0f3809393515319130",
+   "proof_lines": 2672759
+  },
+  {
+   "label": "window_r13_4_size334_0-5-0-8-17",
+   "counts": {
+    "K1": 0,
+    "K3": 5,
+    "M7": 0,
+    "B8": 8,
+    "Q15": 17
+   },
+   "size": 334,
+   "cnf_sha256": "c26388a86cfa89f51e32f5034f2bd9567ac713c0c4af2ece4c6c78957bc12f29",
+   "proof_sha256": "dae7b069929f4a6294b92e2e39e28c128c6fd78593effefd1ad215e370fcaf86",
+   "proof_lines": 3243547
+  },
+  {
+   "label": "window_r13_5_size343_1-6-0-3-20",
+   "counts": {
+    "K1": 1,
+    "K3": 6,
+    "M7": 0,
+    "B8": 3,
+    "Q15": 20
+   },
+   "size": 343,
+   "cnf_sha256": "731938332dfd7d21a2cc5f6f7e493321423bfad1ef126b2ac06c886bba3ecdfe",
+   "proof_sha256": "60af0d4d3e0913248c6b25b1f42bf61f884cf2b83efbd6318f781cbd31ea12e9",
+   "proof_lines": 2578041
+  },
+  {
+   "label": "window_r13_6_size326_0-5-1-8-16",
+   "counts": {
+    "K1": 0,
+    "K3": 5,
+    "M7": 1,
+    "B8": 8,
+    "Q15": 16
+   },
+   "size": 326,
+   "cnf_sha256": "e04a6ed5b1f07372132a842bf021343fef5059ab649cb8098a7862ca63d046da",
+   "proof_sha256": "f5e7928d61a2fb6e691af0aa1cb9eb4372d2c5f6fd18cf8c3cf3b73aa6b8b8a9",
+   "proof_lines": 4498912
+  },
+  {
+   "label": "window_r13_7_size341_1-5-0-5-19",
+   "counts": {
+    "K1": 1,
+    "K3": 5,
+    "M7": 0,
+    "B8": 5,
+    "Q15": 19
+   },
+   "size": 341,
+   "cnf_sha256": "77adfe790f8c9c5fc378bba59a18ad7da75ddcae625e00375ad2d39ee9df3fad",
+   "proof_sha256": "c0dbef541ceb099341c4962e1a249456bbe35a8043baa51acc91b4ff0cff2c16",
+   "proof_lines": 2782609
   }
  ],
  "uncertified": {
@@ -1307,10 +1419,10 @@
    "size343 (0,0,2,13,15)",
    "size344 (0,0,1,14,15)"
   ],
-  "window_mixes_mins_ge_260": 18,
+  "window_mixes_mins_ge_260": 10,
   "split_cases": 27,
   "status": "HiGHS floating-point MILP verdicts only, no DRUP certificate; corrected-encoding SAT for 342/343/344 exceeded 300-600s caps in repair attempt",
-  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 80 distinct mixes DRUP-certified (86 certificate entries incl. 4 duplicate mixes r4_0-3 = mix1-4 and 2 alllong), 45 uncertified (18 mixes + 27 split)."
+  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 88 distinct mixes DRUP-certified (94 certificate entries incl. 4 duplicate mixes r4_0-3 = mix1-4 and 2 alllong), 37 uncertified (10 mixes + 27 split)."
  },
  "erratum": "ERRATUM.md (2026-12-27): original 338 proof over-constrained, replaced"
 }
