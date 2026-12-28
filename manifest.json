@@ -1132,6 +1132,174 @@
    "drup_gz_bytes": 17357605,
    "solver": "Cadical300 (PySAT) with_proof",
    "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r12_0_size336_0-6-0-6-18",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 6,
+     "M7": 0,
+     "B8": 6,
+     "Q15": 18
+    },
+    "size": 336
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "1a2f033fad3ae0bc44cffac4a64d4643b9ca1a22e37a2afd76f66fb3379b16b1",
+   "proof_sha256": "8f14347fea290874fe948b6aaf9b5efcca1edd6bc24392bc0f2b47284df69073",
+   "proof_lines": 3939283,
+   "cnf_gz_bytes": 2968300,
+   "drup_gz_bytes": 19856240,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r12_1_size332_0-5-2-6-17",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 5,
+     "M7": 2,
+     "B8": 6,
+     "Q15": 17
+    },
+    "size": 332
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "4844dac1141a7b6746895d3fe98f910f72c79062b5d443963a95825a9ac8356c",
+   "proof_sha256": "b70fc9efa6600b0eb93efe2a591f07485407d2037b457f837f66b82c34ceb573",
+   "proof_lines": 4521189,
+   "cnf_gz_bytes": 2970317,
+   "drup_gz_bytes": 23691328,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r12_2_size332_1-4-0-8-17",
+   "mix": {
+    "counts": {
+     "K1": 1,
+     "K3": 4,
+     "M7": 0,
+     "B8": 8,
+     "Q15": 17
+    },
+    "size": 332
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "e73aace930d0de0c340de36a1143ffa92dda6ebc4e001a080d2bfa2ce1afa988",
+   "proof_sha256": "2d07617bf8182612de41e7dea5f8a52c76f43c08483c3c1f4219a5f0446912aa",
+   "proof_lines": 3442449,
+   "cnf_gz_bytes": 2966181,
+   "drup_gz_bytes": 17502102,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r12_3_size331_1-4-1-7-17",
+   "mix": {
+    "counts": {
+     "K1": 1,
+     "K3": 4,
+     "M7": 1,
+     "B8": 7,
+     "Q15": 17
+    },
+    "size": 331
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "bddaa70ec52e17232508c187a5ed496421d0a9624bc97097edd3250892237d6a",
+   "proof_sha256": "a1a120d651176bb3fc10b5620df445596014078e39e53210a3f78ac8053f6394",
+   "proof_lines": 3031922,
+   "cnf_gz_bytes": 2967863,
+   "drup_gz_bytes": 14907572,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r12_4_size336_0-7-2-2-19",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 7,
+     "M7": 2,
+     "B8": 2,
+     "Q15": 19
+    },
+    "size": 336
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "c06865a6b1cd59ac120253e89fdcd33c205910c1734ccd704253eacdf8f807a4",
+   "proof_sha256": "78a42c6b37c9511af988d13a032682129f32352f1967744eaabe3eb45a5be1f7",
+   "proof_lines": 3477007,
+   "cnf_gz_bytes": 2961889,
+   "drup_gz_bytes": 16626226,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r12_5_size333_0-6-3-3-18",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 6,
+     "M7": 3,
+     "B8": 3,
+     "Q15": 18
+    },
+    "size": 333
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "17861c95a7efa22355deba7a4e8e914ed502d6132cb71c78c2dfb86c5dafff91",
+   "proof_sha256": "3d8349ac873874235920aa9805bc548a5fc758366d98754b5d61e11da1606ae5",
+   "proof_lines": 3905125,
+   "cnf_gz_bytes": 2964648,
+   "drup_gz_bytes": 19724609,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r12_6_size340_1-5-1-4-19",
+   "mix": {
+    "counts": {
+     "K1": 1,
+     "K3": 5,
+     "M7": 1,
+     "B8": 4,
+     "Q15": 19
+    },
+    "size": 340
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "d5fd4d368aa88f5daa9f29694fb141e7d3e6fddc8daf81b4d74bf73da732726f",
+   "proof_sha256": "46d6375bc3143b4d07b36507f241330b030fb2bdee798eaa91ba64bed5e63af4",
+   "proof_lines": 2873730,
+   "cnf_gz_bytes": 2963513,
+   "drup_gz_bytes": 13167443,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r12_7_size328_0-6-1-6-17",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 6,
+     "M7": 1,
+     "B8": 6,
+     "Q15": 17
+    },
+    "size": 328
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "73e86f4b4e9ba5d450eee9e4768599647c363d3abb4c3412be0828f8ce3e1016",
+   "proof_sha256": "e113493e3e3887459169f211e8caa1a427ff7b67e24679bde187517d6ef4e3b0",
+   "proof_lines": 3909182,
+   "cnf_gz_bytes": 2967293,
+   "drup_gz_bytes": 19751361,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
   }
  ],
  "uncertified": {
@@ -1139,10 +1307,10 @@
    "size343 (0,0,2,13,15)",
    "size344 (0,0,1,14,15)"
   ],
-  "window_mixes_mins_ge_260": 29,
+  "window_mixes_mins_ge_260": 18,
   "split_cases": 27,
   "status": "HiGHS floating-point MILP verdicts only, no DRUP certificate; corrected-encoding SAT for 342/343/344 exceeded 300-600s caps in repair attempt",
-  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 69 distinct mixes DRUP-certified (75 certificate entries incl. 4 duplicate mixes r4_0-3 = mix1-4 and 2 alllong), 56 uncertified (29 mixes + 27 split)."
+  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 80 distinct mixes DRUP-certified (86 certificate entries incl. 4 duplicate mixes r4_0-3 = mix1-4 and 2 alllong), 45 uncertified (18 mixes + 27 split)."
  },
  "erratum": "ERRATUM.md (2026-12-27): original 338 proof over-constrained, replaced"
 }
