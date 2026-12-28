@@ -1069,6 +1069,69 @@
    "cnf_sha256": "1c8ce84b8c058bbc6a3c3a4164b992bde82c2aaf8988e09a3c983387316ebae9",
    "proof_sha256": "3e6ef824a28b7ff7718db53413d4dab5ced10057b82aac25faa965a091e40891",
    "proof_lines": 3017348
+  },
+  {
+   "label": "window_r11_0_size334_0-5-7-0-18",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 5,
+     "M7": 7,
+     "B8": 0,
+     "Q15": 18
+    },
+    "size": 334
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "8acd315ad461fee36aeb3f826306cc2bf0373dc47195ba8ea194a0231afaa61f",
+   "proof_sha256": "5b00f348757faf5fdd59c6630e4a84e990c784376b2c2af491c7f3e67c2bd601",
+   "proof_lines": 2872986,
+   "cnf_gz_bytes": 2970956,
+   "drup_gz_bytes": 14055411,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r11_2_size336_1-4-3-4-18",
+   "mix": {
+    "counts": {
+     "K1": 1,
+     "K3": 4,
+     "M7": 3,
+     "B8": 4,
+     "Q15": 18
+    },
+    "size": 336
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "5f8751baddfed51eaa70e650ff1aabb23dcf11e36023cead2ff2400cb27c7cbc",
+   "proof_sha256": "55093c5d20181c774271408ca23411821808ac46091217d98fe2aaed9095d76a",
+   "proof_lines": 3036687,
+   "cnf_gz_bytes": 2965153,
+   "drup_gz_bytes": 14644183,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
+  },
+  {
+   "label": "window_r11_3_size342_0-7-3-0-20",
+   "mix": {
+    "counts": {
+     "K1": 0,
+     "K3": 7,
+     "M7": 3,
+     "B8": 0,
+     "Q15": 20
+    },
+    "size": 342
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "f8ccca2c8228a56ae5476f9dde1be997b0d499ce904a71a562b233a2acb14612",
+   "proof_sha256": "304b97c2f28e46d720ddda9fae238bd3d5f594400cf8347cce53594c12820137",
+   "proof_lines": 3591225,
+   "cnf_gz_bytes": 2961814,
+   "drup_gz_bytes": 17357605,
+   "solver": "Cadical300 (PySAT) with_proof",
+   "encoding": "window build + slot0=rarest fix ONLY (no lex), lmax=8"
   }
  ],
  "uncertified": {

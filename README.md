@@ -14,7 +14,7 @@ assembled graph of minimum degree ≥ 3 avoiding cycles of lengths
 15×B8 + 15×Q15). No substitution of size ≤ 344 works — in the full
 window regime, not only the all-long regime.
 
-**Certificate caveat, next to the claim:** 56 of 125 window cases
+**Certificate caveat, next to the claim:** 53 of 125 window cases
 have **no proof certificate**; 69 distinct mixes now have DRUP proofs
 (`window_mix{1,2,3,4}_*.drup.gz`, 8 `window_next*_*.drup.gz`,
 7 `window_r3_*_*.drup.gz`, 8 `window_r4_*_*.drup.gz` (r4_0-3
@@ -53,7 +53,7 @@ not resolve Erdős #64.
 - DRUP-certified, independently checkable here: all-long mixes of
   size 338 and 342 (CNF + proof + SHA-256 in `manifest.json`).
 - Decided by HiGHS (floating-point MILP), **no proof certificate** — solver verdicts, not exact-arithmetic proofs: all-long mixes
-  343/344, the 29 window mixes with mins ≥ 260 still uncertified
+  343/344, the 26 window mixes with mins ≥ 260 still uncertified
 (of 98 such mixes), and the 27 split
   cases with mins ≤ 259. Results and walls in `results/`.
 - The checker `drup_check.c` is our own (RUP+RAT+deletions), not
