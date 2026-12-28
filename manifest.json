@@ -1480,6 +1480,422 @@
    "cnf_sha256": "0caffadf07a9af11b853300504e20c692c2de5ff23ee90e89d7b16a818a8b69a",
    "proof_sha256": "9b8390e7acae23cd27d0bcba3a8544ff69b5152d84dad98e7d0296cf71bab2b0",
    "proof_lines": 2825687
+  },
+  {
+   "label": "window_split_noK3_K1eq10",
+   "case": {
+    "k1_exact": 10,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "da6ace3ddeeb147d0cf5000bb6c68452a4eda71c6b848587edc3fb4b2d45cfdb",
+   "proof_sha256": "4745cf8451d4f42225f4e5260a0b14adc100bf5aa17ed08eb87d28ee569f645d",
+   "proof_lines": 2267364
+  },
+  {
+   "label": "window_split_noK3_K1eq11",
+   "case": {
+    "k1_exact": 11,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "db21e267a99238ea5c2e65a7fb4af3799863edf38663bc759d2e46d2e68b2b84",
+   "proof_sha256": "867ecd50a1eb160e2aeaebe50a878afc820259cd6a4517c23fd5b7123514987d",
+   "proof_lines": 1496395
+  },
+  {
+   "label": "window_split_noK3_K1eq12",
+   "case": {
+    "k1_exact": 12,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "737514215045b60d01976624b16b3f1a481bc3213ab6164b4b65f6909709d446",
+   "proof_sha256": "601533f96c641a57b47ef0d1de2c4b17778bfd94f0147d92764d6a8a191cb0c7",
+   "proof_lines": 1731992
+  },
+  {
+   "label": "window_split_noK3_K1eq13",
+   "case": {
+    "k1_exact": 13,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "65d0d987616c55396891ae784afdbe29684dcbef01119831f79192e092e1033c",
+   "proof_sha256": "fa29f7fcd4ec730775af242fb7cacd52a1f3dca4624aeacca9f3c0985bd4d773",
+   "proof_lines": 1521878
+  },
+  {
+   "label": "window_split_noK3_K1eq14",
+   "case": {
+    "k1_exact": 14,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "6c8204c96c8d7f63ce8d758dc1c9d336dc91fbd26d83b29436a479bfff2e69df",
+   "proof_sha256": "07ad42c08a296a262d4275d07a14b4814e0642186bf437e7fbe69410d0ca7e18",
+   "proof_lines": 1461816
+  },
+  {
+   "label": "window_split_noK3_K1eq15",
+   "case": {
+    "k1_exact": 15,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "28acfeb1fd8123ba9743a84cdae1200b96c29c45cdd2c22e8ad9c8885a01f251",
+   "proof_sha256": "244c81cfb395668e8996e50a09979985958f2fb83d7fb9cd7bcdd237d434d941",
+   "proof_lines": 1429509
+  },
+  {
+   "label": "window_split_noK3_K1eq16",
+   "case": {
+    "k1_exact": 16,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "9f069a1510827f7e7db662bed0adef5f0a2f9260d1780aaee8c88de95efdb1d4",
+   "proof_sha256": "6ff379cd80dcc6d5ad387ebbe2f93f3fe5da61314b6875bf21d7d7f115e9942c",
+   "proof_lines": 1499429
+  },
+  {
+   "label": "window_split_noK3_K1eq17",
+   "case": {
+    "k1_exact": 17,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "28ea1db8adcfa67bb4bbb266830efd20aa4824b26e3b3840d6b9d142774d972f",
+   "proof_sha256": "afba711dbd861bb58c1154601936fb8ac1bbfc443f09dadac396441bbc7bee3f",
+   "proof_lines": 1451941
+  },
+  {
+   "label": "window_split_noK3_K1eq18",
+   "case": {
+    "k1_exact": 18,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "f34b1dd4dd5b5ccf9193399867c192a04003107f33dd5fd1c2478d0382211050",
+   "proof_sha256": "2f9f2deed114f84a04a6df346f129de9c0f9bcfbb15a00552f753db301f4acff",
+   "proof_lines": 1770432
+  },
+  {
+   "label": "window_split_noK3_K1eq19",
+   "case": {
+    "k1_exact": 19,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "c1bc0df63e68ef36a341269e1e90b2f28c5e7654bba7372dd76a32b113d4aefc",
+   "proof_sha256": "4120487affbbc9b8bac83102ffb87b6148a4a83adf8f2e3bac13c1d9133fec05",
+   "proof_lines": 1554688
+  },
+  {
+   "label": "window_split_noK3_K1eq20",
+   "case": {
+    "k1_exact": 20,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "58ebaef778d66b050de5fdb2dcb584341420576e0bc1278d61d508245687ef6f",
+   "proof_sha256": "ea6b54ed37db96c2858309e5172a696180e2c1972abb2fc63d2b4bab1670b799",
+   "proof_lines": 2311319
+  },
+  {
+   "label": "window_split_noK3_K1eq21",
+   "case": {
+    "k1_exact": 21,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "ec153b2f5543f4083a441117e04f201ff11dcab786a57f229ace34a8b677200a",
+   "proof_sha256": "823bcaeffc426816c25109d4930fdbb4ddbb3dc576fe2b912e729117269899ca",
+   "proof_lines": 2579944
+  },
+  {
+   "label": "window_split_noK3_K1eq22",
+   "case": {
+    "k1_exact": 22,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "3714a58d3f870784ce68b38fda7b4d22c456aaa8321afb039dc4f38e45e6b449",
+   "proof_sha256": "b2e87c3cfddc26c158ac43dbb3fd77ecf18c7429c978d9ef7570131193741583",
+   "proof_lines": 1438733
+  },
+  {
+   "label": "window_split_noK3_K1eq23",
+   "case": {
+    "k1_exact": 23,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "b0b1aba15fd8c9629d57f4903ceb3b320c2b13c0f0fbdb208c881ff29b7357bb",
+   "proof_sha256": "4d477fd65b5fdd0a36ee4e43a9e3d72a7a4ef0723b7f8ecd64c3d9409e66b5cd",
+   "proof_lines": 2130999
+  },
+  {
+   "label": "window_split_noK3_K1eq24",
+   "case": {
+    "k1_exact": 24,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "a09d2b2e7f7838e4a5a7b3c7a7181529c11c705907734bd326694594ec10c356",
+   "proof_sha256": "1b38a34a13e5d8ebd8620946c1f3a33e62f23de82443ef263e95e483c93419ca",
+   "proof_lines": 1434514
+  },
+  {
+   "label": "window_split_noK3_K1eq25",
+   "case": {
+    "k1_exact": 25,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "24cf31714f000f6282814ee9cb76fa2842e7cda030d23cb913f6026fe5f7dfe0",
+   "proof_sha256": "6aa9b4d57e2753ef01c6a5c01e90217e279e610da44172ff9d6c9a637d26949c",
+   "proof_lines": 94932
+  },
+  {
+   "label": "window_split_noK3_K1eq26",
+   "case": {
+    "k1_exact": 26,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "62182f67dbffc4139e0c62edd34dbcde9dc076222fb9b8cd9e7f6bed84ca79d4",
+   "proof_sha256": "834b4319a5a937ec96f6897c5c2312cd39bfc927bfd469cff1a3d91ac9aecb33",
+   "proof_lines": 86377
+  },
+  {
+   "label": "window_split_noK3_K1eq27",
+   "case": {
+    "k1_exact": 27,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "ced7dba74b7f20b23b89cac85092923644922e6214aaa5f8f40a1c4915e3dd56",
+   "proof_sha256": "8f0c12f209c67be81ccd98955bb07fc24db39012ef85001325ec8163b719ea2f",
+   "proof_lines": 66450
+  },
+  {
+   "label": "window_split_noK3_K1eq28",
+   "case": {
+    "k1_exact": 28,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "367e353323b765edf66fd0c6c339d21809896c0b3bb114af1bb6b515819e491b",
+   "proof_sha256": "4a9dfe380d40bdbc06add35e8c4b6a05835afe89bb433cea21a1e3d77f78b0d1",
+   "proof_lines": 48685
+  },
+  {
+   "label": "window_split_noK3_K1eq29",
+   "case": {
+    "k1_exact": 29,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "480a1ca013f95a71ab74d9ee4aaff131b10a2c0d7f07d4254e51ced53eb9a853",
+   "proof_sha256": "3a966403387da35c445dd420be8872da012e98d36c0ea7d127d05d98f9c2dd4c",
+   "proof_lines": 107255
+  },
+  {
+   "label": "window_split_noK3_K1eq30",
+   "case": {
+    "k1_exact": 30,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "59f8ba4fd25f4d79d16ca1221884607f529c4482fe184d50fed125455c92bbc6",
+   "proof_sha256": "ef6dd17b88d457fbdca4f4c3f298b1435843291f00a4f51086c6641739131cc5",
+   "proof_lines": 1299644
+  },
+  {
+   "label": "window_split_noK3_K1eq5",
+   "case": {
+    "k1_exact": 5,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "d2c52a64e6c81e85d96d559388bec33bbbee8dd572de3181817e01e29d8f2355",
+   "proof_sha256": "b7ccd0c0e23a6f09334ec96073cfe1e576d1432be2b88380944942d08cbe569c",
+   "proof_lines": 2423116
+  },
+  {
+   "label": "window_split_noK3_K1eq6",
+   "case": {
+    "k1_exact": 6,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "0536f2155d3c74e109cb9895c16766d8ec18f324ecf1b4f665403effd215b462",
+   "proof_sha256": "3a4ed14e9114442a72c0910570ef079ada4a1ba88fba74017fbfdd9f73300678",
+   "proof_lines": 2073346
+  },
+  {
+   "label": "window_split_noK3_K1eq7",
+   "case": {
+    "k1_exact": 7,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "694bfa4541d068eadd50c1b6e7a6fac8466499a0f1c3dbc64153d16789e9c371",
+   "proof_sha256": "8f97a5cc907d6706c4bd0b591b028275dd066731ac6ecf33c99719d2d8bccceb",
+   "proof_lines": 2320243
+  },
+  {
+   "label": "window_split_noK3_K1eq8",
+   "case": {
+    "k1_exact": 8,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "55c8dbd092379b16147d68984be097c92122fec60cb03d1efbacb9e9a6d8f27b",
+   "proof_sha256": "fe4501c9d0151f6950b724fa2786a953b9ddf022cc9fb8b0622c9c671cd35e6f",
+   "proof_lines": 2444084
+  },
+  {
+   "label": "window_split_noK3_K1eq9",
+   "case": {
+    "k1_exact": 9,
+    "k3_zero": true,
+    "slot0": "K1",
+    "size_cap": 344,
+    "small_min": 5,
+    "mins_cap": 259,
+    "lmax": 8
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "3822b84619d4b4866441b003321b6aee1ddc2049cb37946543846446ae877b34",
+   "proof_sha256": "5841c4ec45d085230d971c024ea03b2ebdc16f95753562cc5e080927f61e6eda",
+   "proof_lines": 1853749
   }
  ],
  "uncertified": {
@@ -1487,10 +1903,10 @@
    "size343 (0,0,2,13,15)",
    "size344 (0,0,1,14,15)"
   ],
-  "window_mixes_mins_ge_260": 10,
-  "split_cases": 27,
-  "status": "HiGHS floating-point MILP verdicts only, no DRUP certificate; corrected-encoding SAT for 342/343/344 exceeded 300-600s caps in repair attempt",
-  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 88 distinct mixes DRUP-certified (94 certificate entries incl. 4 duplicate mixes r4_0-3 = mix1-4 and 2 alllong), 37 uncertified (10 mixes + 27 split)."
+  "window_mixes_mins_ge_260": 6,
+  "split_cases": 1,
+  "status": "HiGHS floating-point MILP verdicts only, no DRUP certificate for remaining cases",
+  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 92 distinct mixes + 26 split cases DRUP-certified, 7 uncertified (6 stuck mixes + slot0K3 split case)."
  },
  "erratum": "ERRATUM.md (2026-12-27): original 338 proof over-constrained, replaced"
 }
