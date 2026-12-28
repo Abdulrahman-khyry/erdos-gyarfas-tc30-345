@@ -1,0 +1,26 @@
+{
+ "label": "window_r6_6_size325_0-5-2-7-16",
+ "counts": {
+  "K1": 0,
+  "K3": 5,
+  "M7": 2,
+  "B8": 7,
+  "Q15": 16
+ },
+ "size": 325,
+ "slot0": "M7",
+ "lmax": 8,
+ "info": {
+  "cycle_cons": 270,
+  "cycles": 90
+ },
+ "cnf_sha256": "29649670ca771a08e97f2f2f97ff4c26f663750658091bb19f1f40e0e335154d",
+ "status": "UNSAT",
+ "wall": 262.76,
+ "vars": 163942,
+ "clauses": 807465,
+ "proof_lines": 4526530,
+ "proof_sha256": "02b435438e57b0f73e595fce5edfb5f8504f1fb8b2b1b2e13efe8b87ddd3af9c",
+ "window_r6_6_size325_0-5-2-7-16.cnf.gz_bytes": 2966164,
+ "window_r6_6_size325_0-5-2-7-16.drup.gz_bytes": 23650562
+}

@@ -537,6 +537,118 @@
    "cnf_sha256": "3b702b8a11d88e717adf6e568ce5070b708b432f24a2d55516d34a1193b50b72",
    "proof_sha256": "db4108ff4e25bcdd70aaee0bec25825a8145f94167ec149f0415c649982ff93f",
    "proof_lines": 3918089
+  },
+  {
+   "label": "window_r6_0_size337_0-5-4-3-18",
+   "counts": {
+    "K1": 0,
+    "K3": 5,
+    "M7": 4,
+    "B8": 3,
+    "Q15": 18
+   },
+   "size": 337,
+   "cnf_sha256": "79758d3b6bcf104985469362f1bc7509a6d484db913a45a3f443cbc48f43e81f",
+   "proof_sha256": "944f49e515214cca3b75cc01a6655b1a02f86e7b85e3153900a457403c12b734",
+   "proof_lines": 4362839
+  },
+  {
+   "label": "window_r6_1_size335_2-3-2-5-18",
+   "counts": {
+    "K1": 2,
+    "K3": 3,
+    "M7": 2,
+    "B8": 5,
+    "Q15": 18
+   },
+   "size": 335,
+   "cnf_sha256": "4d04f430fc38044706881d152fe712f1875f4bcc5df5999aa9414514d52f3dc6",
+   "proof_sha256": "d2f6a0d3944ff6c728b9d60750f1ee0743cb3dea39b310e8f06321af43c8b774",
+   "proof_lines": 3416913
+  },
+  {
+   "label": "window_r6_2_size325_1-4-0-9-16",
+   "counts": {
+    "K1": 1,
+    "K3": 4,
+    "M7": 0,
+    "B8": 9,
+    "Q15": 16
+   },
+   "size": 325,
+   "cnf_sha256": "2230286cec47129c6dffcd55e404e2ab7525c5e516097e6fb070281fb1bf6f0a",
+   "proof_sha256": "1a008c3ec9d8160fe27e6b5b6bcfe38d0acc93f54ec32b2d7019ac738404b661",
+   "proof_lines": 3472082
+  },
+  {
+   "label": "window_r6_3_size333_1-5-1-5-18",
+   "counts": {
+    "K1": 1,
+    "K3": 5,
+    "M7": 1,
+    "B8": 5,
+    "Q15": 18
+   },
+   "size": 333,
+   "cnf_sha256": "ee92b498ac7c29808518c99756a5ce1eecc6a65bdfc1fb50ccdbb33ee40ef0d5",
+   "proof_sha256": "338cd818c0e1465f61a5dd4be2d65eb92fe104ca543e507c73faddb8572e9b84",
+   "proof_lines": 2896972
+  },
+  {
+   "label": "window_r6_4_size336_2-3-1-6-18",
+   "counts": {
+    "K1": 2,
+    "K3": 3,
+    "M7": 1,
+    "B8": 6,
+    "Q15": 18
+   },
+   "size": 336,
+   "cnf_sha256": "e1c89922e6d0cb31656516b894da99b1af2fa6c058209fc48885ea2e13fc5792",
+   "proof_sha256": "b6a9437ec0fe561e4c1bbb8ecb6a1f145df3562560e4ca06ac2c23e6327b4ed4",
+   "proof_lines": 6551531
+  },
+  {
+   "label": "window_r6_5_size330_0-5-4-4-17",
+   "counts": {
+    "K1": 0,
+    "K3": 5,
+    "M7": 4,
+    "B8": 4,
+    "Q15": 17
+   },
+   "size": 330,
+   "cnf_sha256": "f5bbbcc7bfd7b722375b99893ec7fb65242a454202bbc96ab5956c92fcdc68c1",
+   "proof_sha256": "b088687f6b0a0480cb3f6869a31eaafca1409369864beb8d50659a0eabc4f6f9",
+   "proof_lines": 4358088
+  },
+  {
+   "label": "window_r6_6_size325_0-5-2-7-16",
+   "counts": {
+    "K1": 0,
+    "K3": 5,
+    "M7": 2,
+    "B8": 7,
+    "Q15": 16
+   },
+   "size": 325,
+   "cnf_sha256": "29649670ca771a08e97f2f2f97ff4c26f663750658091bb19f1f40e0e335154d",
+   "proof_sha256": "02b435438e57b0f73e595fce5edfb5f8504f1fb8b2b1b2e13efe8b87ddd3af9c",
+   "proof_lines": 4526530
+  },
+  {
+   "label": "window_r6_7_size344_1-5-4-0-20",
+   "counts": {
+    "K1": 1,
+    "K3": 5,
+    "M7": 4,
+    "B8": 0,
+    "Q15": 20
+   },
+   "size": 344,
+   "cnf_sha256": "85b8044d919c603dd7fab58bf581f36e5a03b6335b09c4d584975844def6134e",
+   "proof_sha256": "2f1b8c6421f20bc33838e0b7008ef6a72ffdb60ff34f8a79896a18e7932c991e",
+   "proof_lines": 2798367
   }
  ],
  "uncertified": {
@@ -544,10 +656,10 @@
    "size343 (0,0,2,13,15)",
    "size344 (0,0,1,14,15)"
   ],
-  "window_mixes_mins_ge_260": 67,
+  "window_mixes_mins_ge_260": 59,
   "split_cases": 27,
   "status": "HiGHS floating-point MILP verdicts only, no DRUP certificate; corrected-encoding SAT for 342/343/344 exceeded 300-600s caps in repair attempt",
-  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 31 distinct mixes DRUP-certified (37 certificate entries incl. 4 duplicate mixes r4_0-3 = mix1-4 and 2 alllong), 94 uncertified. Count corrected 2026-12-28: earlier caveat double-counted duplicates."
+  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 39 distinct mixes DRUP-certified (45 certificate entries incl. 4 duplicate mixes r4_0-3 = mix1-4 and 2 alllong), 86 uncertified (59 mixes + 27 split). Count corrected 2026-12-28: earlier caveat double-counted duplicates."
  },
  "erratum": "ERRATUM.md (2026-12-27): original 338 proof over-constrained, replaced"
 }
