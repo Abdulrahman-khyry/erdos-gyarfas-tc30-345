@@ -1914,6 +1914,24 @@
    "cnf_sha256": "7ef290149eaa3ca532ea6f47a17f6c9bababfbb38da7613c79831b381c79dda8",
    "proof_sha256": "bc2fd21a5ba2c23aa0738c3e06746ec718c133d7d85709630ff57a14565faaf4",
    "proof_lines": 7554920
+  },
+  {
+   "label": "window_stuck_size341_1-6-2-1-20",
+   "case": {
+    "counts": {
+     "K1": 1,
+     "K3": 6,
+     "M7": 2,
+     "B8": 1,
+     "Q15": 20
+    },
+    "slot0": "Q15",
+    "lmax": 10
+   },
+   "status": "UNSAT",
+   "cnf_sha256": "afc4ea4971c783fef3c4dff488cd46bbb7fde1944e80b8e627b5ade7c8a51420",
+   "proof_sha256": "615efcd45f58d38b2472a2ed9aa213df9a4bab1468d10d90fee14fc35044f058",
+   "proof_lines": 8426218
   }
  ],
  "uncertified": {
