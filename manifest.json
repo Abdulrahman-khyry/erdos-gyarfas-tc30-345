@@ -1939,10 +1939,10 @@
    "size343 (0,0,2,13,15)",
    "size344 (0,0,1,14,15)"
   ],
-  "window_mixes_mins_ge_260": 2,
+  "window_mixes_mins_ge_260": 1,
   "split_cases": 1,
   "status": "HiGHS floating-point MILP verdicts only, no DRUP certificate for remaining cases",
-  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 96 distinct mixes + 26 split cases DRUP-certified, 3 uncertified (2 stuck mixes + slot0K3 split case). Mix (2,4,1,4,19) certified 2026-12-29 via 64-cube slot1+slot2 split (slot0=M7, lmax=8, all UNSAT); its ~1.1GB gz proof set is held locally pending Git LFS / release-asset decision, not yet in repo. Mix (1,5,4,1,19) certified 2026-12-29 via slot1+slot2 cube split (63 cubes: 50 DRUP UNSAT, 13 UNKNOWN split on slot3 into 104 cubes all DRUP UNSAT; slot0=B8, lmax=8); its ~2.8GB gz proof set is held locally pending the same decision."
+  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 97 distinct mixes + 26 split cases DRUP-certified, 2 uncertified (1 stuck mix + slot0K3 split case). Mix (2,4,1,4,19) certified 2026-12-29 via 64-cube slot1+slot2 split (slot0=M7, lmax=8, all UNSAT); its ~1.1GB gz proof set is held locally pending Git LFS / release-asset decision, not yet in repo. Mix (1,5,4,1,19) certified 2026-12-29 via slot1+slot2 cube split (63 cubes: 50 DRUP UNSAT, 13 UNKNOWN split on slot3 into 104 cubes all DRUP UNSAT; slot0=B8, lmax=8); its ~2.8GB gz proof set is held locally pending the same decision. Mix (2,3,5,1,19) certified 2026-12-29 via slot1+slot2 cube split (64 cubes: 55 DRUP UNSAT, 9 UNKNOWN split on slot3 into 72 cubes all DRUP UNSAT; slot0=B8, lmax=8); its ~2.4GB gz proof set is held locally pending the same decision."
  },
  "erratum": "ERRATUM.md (2026-12-27): original 338 proof over-constrained, replaced"
 }
