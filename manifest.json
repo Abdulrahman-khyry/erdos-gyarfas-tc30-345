@@ -1939,10 +1939,10 @@
    "size343 (0,0,2,13,15)",
    "size344 (0,0,1,14,15)"
   ],
-  "window_mixes_mins_ge_260": 5,
+  "window_mixes_mins_ge_260": 3,
   "split_cases": 1,
   "status": "HiGHS floating-point MILP verdicts only, no DRUP certificate for remaining cases",
-  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 93 distinct mixes + 26 split cases DRUP-certified, 6 uncertified (5 stuck mixes + slot0K3 split case)."
+  "note": "125 window cases = 98 mixes mins>=260 + 27 split; 95 distinct mixes + 26 split cases DRUP-certified, 4 uncertified (3 stuck mixes + slot0K3 split case). Mix (2,4,1,4,19) certified 2026-12-29 via 64-cube slot1+slot2 split (slot0=M7, lmax=8, all UNSAT); its ~1.1GB gz proof set is held locally pending Git LFS / release-asset decision, not yet in repo."
  },
  "erratum": "ERRATUM.md (2026-12-27): original 338 proof over-constrained, replaced"
 }
