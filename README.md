@@ -79,8 +79,12 @@ not resolve Erdős #64.
 
 - DRUP-certified, independently checkable here: all-long mixes of
   size 338 and 342 (CNF + proof + SHA-256 in `manifest.json`).
-- Decided by HiGHS (floating-point MILP), **no proof certificate** — solver verdicts, not exact-arithmetic proofs: all-long mixes
-  343/344 only. All 125 window cases (98 mixes with mins ≥ 260 and
+- All-long mix 344 (0,0,1,14,15) was DRUP-certified 2026-12-30 by a
+  36-cube slot1+slot2 option split (all 36 cubes DRUP UNSAT,
+  Cadical300, slot0=M7; proof set ~1.3GB gz held locally pending the
+  Git LFS / release-asset decision, not yet in this repo).
+- Decided by HiGHS (floating-point MILP), **no proof certificate** — solver verdicts, not exact-arithmetic proofs: all-long mix
+  343 only. All 125 window cases (98 mixes with mins ≥ 260 and
   27 split cases with mins ≤ 259) are now DRUP-certified; the
   cube-split proof sets are held locally pending a Git LFS /
   release-asset decision and are not yet in this repo. Results and
