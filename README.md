@@ -14,8 +14,8 @@ assembled graph of minimum degree ≥ 3 avoiding cycles of lengths
 15×B8 + 15×Q15). No substitution of size ≤ 344 works — in the full
 window regime, not only the all-long regime.
 
-**Certificate caveat, next to the claim:** 1 of 125 window cases
-has **no proof certificate**; 98 distinct mixes and 26 split cases now have DRUP proofs
+**Certificate status, next to the claim:** 0 of 125 window cases
+remain uncertified; 98 distinct mixes and 27 split cases now have DRUP proofs
 (`window_mix{1,2,3,4}_*.drup.gz`, 8 `window_next*_*.drup.gz`,
 7 `window_r3_*_*.drup.gz`, 8 `window_r4_*_*.drup.gz` (r4_0-3
 duplicate mix1-4; count corrected 2026-12-28) and
@@ -47,8 +47,14 @@ held locally pending the same decision); mix (1,4,5,1,19) was
 certified 2026-12-29 by a slot1+slot2 cube split (all 63 cubes DRUP
 UNSAT directly, no slot3 split needed; slot0=B8, lmax=8) — its proof
 set (~1.4GB gz) is likewise held locally pending the same decision)
-— the remaining 1 case
-rests on HiGHS floating-point MILP verdicts. See ERRATUM.md
+— and the final split case (slot0=K3) was certified 2026-12-30 by a
+55-cube slot1-option + slot2-type split (all 55 cubes DRUP UNSAT:
+51 at lmax=8 (incl. the 4 hard Q15 cubes, single-worker), 2 at
+lmax=10, 2 at lmax=12; lmax=8/10 SATs were relaxation artefacts
+with assembled C16>0) — its proof set (~1.9GB gz) is likewise held
+locally pending the same decision. All 125 window cases are now
+DRUP-certified, though the cube-split proof sets above are not yet
+in this repo. See ERRATUM.md
 (2026-12-27) for a symmetry-breaking bug in the originally
 published 338 proof and its correction.
 
@@ -74,9 +80,11 @@ not resolve Erdős #64.
 - DRUP-certified, independently checkable here: all-long mixes of
   size 338 and 342 (CNF + proof + SHA-256 in `manifest.json`).
 - Decided by HiGHS (floating-point MILP), **no proof certificate** — solver verdicts, not exact-arithmetic proofs: all-long mixes
-  343/344 and the 1 remaining split
-  case (slot0=K3) with mins ≤ 259. All 98 window mixes with
-  mins ≥ 260 are now DRUP-certified. Results and walls in `results/`.
+  343/344 only. All 125 window cases (98 mixes with mins ≥ 260 and
+  27 split cases with mins ≤ 259) are now DRUP-certified; the
+  cube-split proof sets are held locally pending a Git LFS /
+  release-asset decision and are not yet in this repo. Results and
+  walls in `results/`.
 - The checker `drup_check.c` is our own (RUP+RAT+deletions), not
   drat-trim. The encoding (catalogue, interval contiguity, domination,
   symmetry fixes) is argued in `NOTE.md` §1–3, not machine-certified.
