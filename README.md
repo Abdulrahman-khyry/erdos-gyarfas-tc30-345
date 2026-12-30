@@ -4,6 +4,17 @@ Computer-assisted partial result on the Erdős–Gyárfás conjecture
 (Erdős problem #64). Published 2026-12-27 with the limits below
 stated up front. Not peer reviewed.
 
+> **Proof artefacts available on request.** Every case in this
+> package is DRUP-certified (0 uncertified). The seven cube-split
+> proof sets (~11.7 GB compressed in total) are complete and retained
+> locally; they are not in this repository **only because of their
+> size**, not because they are missing or unfinished. Anyone who
+> wants to check them can request any set — see “Proof artefacts
+> available on request” below for the list and how to ask. Hashes
+> for everything in this repo are in `manifest.json` and
+> `SHA256SUMS`; a requested set is supplied with SHA-256 hashes for
+> every CNF/proof file in it.
+
 ## Claim (exact scope)
 
 Substituting a 3-port gadget from the catalogue {K1, K3, M7, B8, Q15}
@@ -34,27 +45,24 @@ duplicate mix1-4; count corrected 2026-12-28) and
 slot0-only symmetry, quotient cycles L<=8; the slowest mix
 (2,4,1,4,19) was certified 2026-12-29 by a 64-cube slot1+slot2 split
 (all 64 cubes DRUP UNSAT, slot0=M7, lmax=8) — its 128 CNF/proof
-files (~1.1GB gz) are held locally pending a Git LFS / release-asset
-decision and are **not yet in this repo**); mix (1,5,4,1,19) was
+files (~1.1GB gz) are held locally and **available on request** (see “Proof artefacts available on request” below) and are **not in this repo (size only)**); mix (1,5,4,1,19) was
 certified 2026-12-29 by a slot1+slot2 cube split (63 cubes: 50 DRUP
 UNSAT directly, 13 UNKNOWN split on slot3 into 104 cubes, all DRUP
 UNSAT; slot0=B8, lmax=8) — its proof set (~2.8GB gz) is likewise
-held locally pending the same decision); mix (2,3,5,1,19) was
+held locally and **available on request** (see below)); mix (2,3,5,1,19) was
 certified 2026-12-29 by a slot1+slot2 cube split (64 cubes: 55 DRUP
 UNSAT directly, 9 UNKNOWN split on slot3 into 72 cubes, all DRUP
 UNSAT; slot0=B8, lmax=8) — its proof set (~2.4GB gz) is likewise
-held locally pending the same decision); mix (1,4,5,1,19) was
+held locally and **available on request** (see below)); mix (1,4,5,1,19) was
 certified 2026-12-29 by a slot1+slot2 cube split (all 63 cubes DRUP
 UNSAT directly, no slot3 split needed; slot0=B8, lmax=8) — its proof
-set (~1.4GB gz) is likewise held locally pending the same decision)
+set (~1.4GB gz) is likewise held locally and **available on request** (see below))
 — and the final split case (slot0=K3) was certified 2026-12-30 by a
 55-cube slot1-option + slot2-type split (all 55 cubes DRUP UNSAT:
 51 at lmax=8 (incl. the 4 hard Q15 cubes, single-worker), 2 at
 lmax=10, 2 at lmax=12; lmax=8/10 SATs were relaxation artefacts
-with assembled C16>0) — its proof set (~1.9GB gz) is likewise held
-locally pending the same decision. All 125 window cases are now
-DRUP-certified, though the cube-split proof sets above are not yet
-in this repo. See ERRATUM.md
+with assembled C16>0) — its proof set (~1.9GB gz) is likewise held locally and **available on request** (see below). All 125 window cases are now
+DRUP-certified, though the cube-split proof sets above are held locally and **available on request** (next section). See ERRATUM.md
 (2026-12-27) for a symmetry-breaking bug in the originally
 published 338 proof and its correction.
 
@@ -81,21 +89,56 @@ not resolve Erdős #64.
   size 338 and 342 (CNF + proof + SHA-256 in `manifest.json`).
 - All-long mix 344 (0,0,1,14,15) was DRUP-certified 2026-12-30 by a
   36-cube slot1+slot2 option split (all 36 cubes DRUP UNSAT,
-  Cadical300, slot0=M7; proof set ~1.3GB gz held locally pending the
-  Git LFS / release-asset decision, not yet in this repo).
+  Cadical300, slot0=M7; proof set ~1.3GB gz held locally and **available on request** (see below), not in this repo (size only)).
 - All-long mix 343 (0,0,2,13,15) was DRUP-certified 2026-12-30 by a
   72-cube slot1+slot2 option split (all 72 cubes DRUP UNSAT,
-  Cadical300, slot0=M7; proof set ~0.78GB gz held locally pending the
-  same Git LFS / release-asset decision, not yet in this repo). No
+  Cadical300, slot0=M7; proof set ~0.78GB gz held locally and **available on request** (see below), not in this repo (size only)). No
   all-long mix now rests on a HiGHS verdict alone.
 - All 125 window cases (98 mixes with mins ≥ 260 and
   27 split cases with mins ≤ 259) are now DRUP-certified; the
-  cube-split proof sets are held locally pending a Git LFS /
-  release-asset decision and are not yet in this repo. Results and
+  cube-split proof sets are held locally and **available on request** (see below) and are not in this repo (size only). Results and
   walls in `results/`.
 - The checker `drup_check.c` is our own (RUP+RAT+deletions), not
   drat-trim. The encoding (catalogue, interval contiguity, domination,
   symmetry fixes) is argued in `NOTE.md` §1–3, not machine-certified.
+
+## Proof artefacts available on request
+
+**These proof sets exist, are complete, and are available to anyone
+who asks.** They are held locally instead of in this repository
+purely because of their combined size (~11.7 GB compressed); their
+absence here is a storage decision, not a gap in the certification:
+all 125 window cases and all four all-long mixes are DRUP-certified,
+with 0 cases uncertified.
+
+| Proof set | Cubes (all DRUP UNSAT) | Size (gz) |
+|---|---|---|
+| Window mix (2,4,1,4,19) | 64 | ~1.1 GB |
+| Window mix (1,5,4,1,19) | 50 + 104 (slot3 split) | ~2.8 GB |
+| Window mix (2,3,5,1,19) | 55 + 72 (slot3 split) | ~2.4 GB |
+| Window mix (1,4,5,1,19) | 63 | ~1.4 GB |
+| Window split case slot0=K3 | 55 | ~1.9 GB |
+| All-long mix 344 (0,0,1,14,15) | 36 | ~1.3 GB |
+| All-long mix 343 (0,0,2,13,15) | 72 | ~0.78 GB |
+
+**How to request:** open a GitHub issue on this repository titled
+`Proof request: <set name>` (for example
+`Proof request: window mix (1,5,4,1,19)`), naming the set or sets
+you want. We will provide a download for exactly those artefacts
+(release assets or a file transfer, whichever fits the size),
+together with a SHA-256 hash list covering every CNF and proof file
+in the set, so you can verify the files you received
+(`sha256sum -c`) and check each proof with `drup_check.c` in this
+repo. No justification is needed — checking the work is reason
+enough.
+
+**Hashes already published here:** `manifest.json` records
+`cnf_sha256` and `proof_sha256` for the 126 certificates whose
+files are in this repository, and `SHA256SUMS` hashes every file in
+the package. The cube-split sets above are recorded in
+`manifest.json` (status/note) with their cube counts and sizes;
+their per-file SHA-256 lists are supplied with the artefacts on
+request, as described above.
 
 ## Verify
 
